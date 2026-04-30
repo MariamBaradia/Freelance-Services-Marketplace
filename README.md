@@ -1,6 +1,6 @@
 # 🚀 Freelance Services Marketplace
 
-A complete web-based freelance services marketplace platform built with **pure PHP** and **MySQL**. This platform connects clients with freelancers, enabling service listing, browsing, ordering, and complete order lifecycle management.
+A complete web-based freelance services marketplace platform built with **HTML, CSS, PHP** and **MySQL**. This platform connects clients with freelancers, enabling service listing, browsing, ordering, and complete order lifecycle management.
 
 ---
 
